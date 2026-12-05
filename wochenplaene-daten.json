@@ -12,6 +12,72 @@
  ],
  "wochen": [
   {
+   "id": "3n1juky",
+   "titel": "11. Woche",
+   "von": "2026-12-07",
+   "bis": "2026-12-11",
+   "fuer": [
+    "tinnmwx",
+    "v6ca4kh"
+   ],
+   "thema": "",
+   "hinweis": "4.Kl.: Division mit Rest, Sachaufgaben\n5.Kl.: Rechenvorteile und Rechengesetze\n6.Kl.: Dezimalzahlen",
+   "bloecke": [
+    {
+     "id": "dw68igh",
+     "name": "Pflichtaufgaben",
+     "farbe": "#1f4e9c",
+     "aufgaben": [
+      {
+       "id": "wowc1m6",
+       "art": "Klasse 4",
+       "niveau": "★",
+       "text": "S. 87, Bsp.(2), #2a-f, 4 a-f, 9a,b\nS.88-89, 2 Aufgaben mit Frage (F:), Rechnung(R:) und Antwortsatz(A:)",
+       "material": "Sekundo 5",
+       "anhaenge": []
+      },
+      {
+       "id": "ija5qrk",
+       "art": "Klasse 5",
+       "niveau": "★★",
+       "text": "S.128, Merksätze + Beispiel in das Regelheft, \nS. 129, # 1,5,7,8,9,10,*12",
+       "material": "Dreifach Mathe 5",
+       "anhaenge": []
+      },
+      {
+       "id": "1yf3jg4",
+       "art": "Klasse 6",
+       "niveau": "★★★",
+       "text": "S. 56, #17,18,21,22,20 in das Regelheft\nS. 57, Merksatz + Bsp., #23,24",
+       "material": "Matherad 6",
+       "anhaenge": []
+      }
+     ]
+    },
+    {
+     "id": "rzhrvwa",
+     "name": "Üben & Trainieren",
+     "farbe": "#0f8a55",
+     "aufgaben": []
+    },
+    {
+     "id": "cooqv9o",
+     "name": "Wahl- & Knobelaufgaben",
+     "farbe": "#b8791a",
+     "aufgaben": [
+      {
+       "id": "l6k1ap0",
+       "art": "alle",
+       "niveau": "",
+       "text": " *Die Schnecke im Brunnen* \nEine Schnecke sitzt am Boden eines 10m tiefen Brunnens. Tagsüber kriecht sie 3m nach oben, nachts rutscht sie 2m zurück. An welchem Tag erreicht sie den Rand?",
+       "material": "",
+       "anhaenge": []
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "je4eq7s",
    "titel": "10. Woche",
    "von": "2026-11-30",
